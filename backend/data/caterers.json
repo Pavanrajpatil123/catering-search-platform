@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Royal Feast Catering",
+    "location": "New Delhi",
+    "pricePerPlate": 750,
+    "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "Chinese"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 2,
+    "name": "Spice Route Events",
+    "location": "Mumbai",
+    "pricePerPlate": 950,
+    "cuisines": [
+      "Continental",
+      "Italian",
+      "Indian"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "name": "Green Leaf Caterers",
+    "location": "Bengaluru",
+    "pricePerPlate": 600,
+    "cuisines": [
+      "South Indian",
+      "Jain",
+      "Vegan"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 4,
+    "name": "Urban Banquet Co.",
+    "location": "Hyderabad",
+    "pricePerPlate": 820,
+    "cuisines": [
+      "Biryani",
+      "Hyderabadi",
+      "Desserts"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "name": "Golden Spoon Catering",
+    "location": "Pune",
+    "pricePerPlate": 550,
+    "cuisines": [
+      "Maharashtrian",
+      "Punjabi",
+      "Street Food"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 6,
+    "name": "The Wedding Table",
+    "location": "Jaipur",
+    "pricePerPlate": 1200,
+    "cuisines": [
+      "Rajasthani",
+      "Live Counters",
+      "Sweets"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 7,
+    "name": "Ocean Pearl Caterers",
+    "location": "Chennai",
+    "pricePerPlate": 700,
+    "cuisines": [
+      "Seafood",
+      "South Indian",
+      "Thai"
+    ],
+    "rating": 4.4
+  }
+]
